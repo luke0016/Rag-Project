@@ -1,0 +1,8 @@
+ollama
+numpy
+sentence-transformers
+faiss-cpu
+pypdf
+nltk
+scikit-learn
+pandas
